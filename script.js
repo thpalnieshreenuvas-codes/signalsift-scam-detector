@@ -1,6 +1,7 @@
 const form = document.getElementById("analyzer-form");
 const messageInput = document.getElementById("message-input");
 const results = document.getElementById("results");
+const API_BASE_URL = "http://127.0.0.1:8000";
 
 const clearButton = document.getElementById("clear-button");
 const sampleButton = document.getElementById("sample-button");
@@ -121,7 +122,7 @@ form.addEventListener("submit", async function (event) {
         // Send the message to our Python backend.
 
         const response = await fetch(
-            "http://127.0.0.1:8000/predict",
+            `${API_BASE_URL}/predict`,
             {
                 method: "POST",
 
