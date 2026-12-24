@@ -1,7 +1,7 @@
 const form = document.getElementById("analyzer-form");
 const messageInput = document.getElementById("message-input");
 const results = document.getElementById("results");
-const API_BASE_URL = "http://127.0.0.1:8000";
+const API_BASE_URL = "https://signalsift-api.onrender.com";
 
 const clearButton = document.getElementById("clear-button");
 const sampleButton = document.getElementById("sample-button");
